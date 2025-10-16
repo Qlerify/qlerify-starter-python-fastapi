@@ -1,0 +1,12 @@
+[project]
+name = "qlerify-starter-python-fastapi"
+version = "0.1.0"
+description = "Production-ready FastAPI app with dynamic router loading"
+requires-python = ">=3.10"
+dependencies = [
+  "fastapi>=0.115",
+  "uvicorn[standard]>=0.30",
+  "pydantic>=2.7",
+  "python-dotenv>=1.0"
+  "pydantic-settings>=2.0"
+]

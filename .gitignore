@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.env
+.env*
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# VS Code
+.vscode/
+
+# Egg info
+*.egg-info/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Test and coverage
+.coverage
+htmlcov/
+.tox/
+
+# Uvicorn
+*.db
+
+# Misc
+*.sqlite3
+
+# Build
+build/
+dist/
+
+# Pyproject
+__pypackages__/
+
+# Others
+*.bak
+*.swp
+*.swo
